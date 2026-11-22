@@ -8,36 +8,41 @@
 Smart contract and blockchain security researcher, and software developer in Perth, Australia.
 
 [tradi3.com](https://tradi3.com/) ·
+[Public reports](https://tradi3.com/reports/) ·
 [Audit portfolio](https://github.com/krutftw/audit-portfolio) ·
+[Immunefi](https://immunefi.com/profile/Tradi3/) ·
+[Cantina](https://cantina.xyz/u/Tradi3) ·
+[Sherlock](https://audits.sherlock.xyz/watson/Tradi3) ·
 [Email](mailto:hello@tradi3.com) ·
 [X](https://x.com/Tradi3_)
 
 ## Security research
 
-I review smart contracts and blockchain systems, focusing on accounting, AMMs, oracle integrations, transaction security, and access control.
+I review DeFi contracts, blockchain runtimes, and wallet/signing systems, focusing on accounting invariants, AMMs, oracle normalization, transaction security, and access control.
 
 | Competition | Result | Placement | Public record |
 | --- | --- | --- | --- |
 | ENS | 17 Critical · 1 High · 4 Medium · 1 Low | **15th of 186 listed researchers** | [Immunefi](https://immunefi.com/audit-competition/audit-competition-ens/leaderboard/) |
-| Firelight | 2 High | **2nd** | [Immunefi](https://immunefi.com/audit-competition/audit-comp-firelight-1/leaderboard/) |
-| Quantus | 1 Critical · 1 High | **8th** | [Immunefi](https://immunefi.com/audit-competition/audit-comp-quantus/leaderboard/) |
-| Revert Finance · StableSwap Hooks | 1 High · 1 Medium | — | [Cantina](https://cantina.xyz/competitions/e55ee7b9-6c99-42f8-8338-39f3dd134ef3/leaderboard) |
-| Metric | 3 Medium | — | [Sherlock](https://audits.sherlock.xyz/watson/Tradi3) |
+| Firelight | 2 High | **2nd of 133** | [Immunefi](https://immunefi.com/audit-competition/audit-comp-firelight-1/leaderboard/) |
+| Quantus | 1 Critical · 1 High | **8th of 65** | [Immunefi](https://immunefi.com/audit-competition/audit-comp-quantus/leaderboard/) |
+| Revert Finance · StableSwap Hooks | 1 High · 1 Medium | 58th of 269 | [Cantina](https://cantina.xyz/competitions/e55ee7b9-6c99-42f8-8338-39f3dd134ef3/leaderboard) |
+| Metric | 3 Medium | 24th | [Sherlock](https://audits.sherlock.xyz/watson/Tradi3) |
 | Base Azul | 1 Medium | 53rd | [Immunefi](https://immunefi.com/audit-competition/audit-comp-base-azul/leaderboard/) |
 | Morpho Midnight | 1 Low | — | [Cantina](https://cantina.xyz/code/4679e0fa-85f7-4ea5-8827-ee6c70bdee6b/findings/652) |
 
 ENS credits **23 valid submissions: 1 Chief and 22 duplicates**, plus 1 separate Insight. The **17 Critical-rated submissions** are the highest Critical count among the leaderboard's 186 listed researchers. These counts include duplicates and do not represent unique vulnerabilities.
 
-The [Immunefi profile](https://immunefi.com/profile/Tradi3/) on 19 October 2026 shows **Top Ranked, 77th all time**, with **28 accepted audit competition reports (17 Critical, 4 High, 5 Medium, 1 Low, 1 Insight)** and **$5,946** in displayed total earnings. These are Immunefi totals, not an all-platform total, and they include accepted duplicate reports.
+Verified on 23 November 2026, the [Immunefi profile](https://immunefi.com/profile/Tradi3/) lists **Top Ranked (#82 all time, #61 in 2026)**, with **29 published paid audit competition reports (18 Critical, 4 High, 5 Medium, 1 Low, 1 Insight)** across the published competitions above and **$5,946** in paid earnings. Only publicly published competitions are listed here; totals include accepted duplicate reports.
 
-[Public competition reports](https://tradi3.com/reports/) · [Revert Finance High write-up](https://github.com/krutftw/audit-portfolio/blob/main/findings/2026-04-revert-finance-stableswap-hooks.md)
+[All 11 public write-ups](https://tradi3.com/reports/#archive) · [Machine-readable index (JSON)](https://tradi3.com/findings.json) · [Revert Finance High write-up](https://github.com/krutftw/audit-portfolio/blob/main/findings/2026-04-revert-finance-stableswap-hooks.md)
 
-## Software I build
+## Software & open source
 
 - **[AskJohnno](https://askjohnno.com/)**: researched sports forecasts delivered privately through Telegram, with every settled result kept on a [public record](https://askjohnno.com/record). Owner and developer.
-- **[Bounty Operator](https://bountyoperator.com/)**: pre-submission review for bug bounty reports and smart contract findings, with file-and-line citations, prior-art checks, MCP agent tools, and the Paydirt model benchmark. [Source](https://github.com/bountyoperator/bounty-operator).
+- **[Bounty Operator](https://bountyoperator.com/)**: evidence-checked pre-submission review for bug bounty reports and smart contract findings, with file-and-line citations, counterarguments, SHA-256 review packets, and MCP agent tools. [Source](https://github.com/bountyoperator/bounty-operator).
 - **[PolyTraderBot](https://www.polytraderbot.com/)**: non-custodial Polymarket [trading terminal](https://terminal.polytraderbot.com/terminal/) with pre-trade cost previews and verified P&L cards, alongside six self-hosted trading bots. Owner and developer.
 - **[PolyTortoise](https://polytortoise.com/)**: automated Polymarket copy trading in Telegram, with free paper mode and configurable position and loss limits. Developer.
 - **[Svarog Launcher](https://svaroglauncher.com/)**: Solana token-launching, bundling, and trading software for Pump.fun and Raydium. Lead developer.
-- **[Switchya & Switchyard](https://switchya.com/)**: local coding workspace and CLI for Codex, Claude Code, Antigravity, and API models, paired with an open-source Rust LLM gateway. [Source](https://github.com/ichikuruma22-star/switchyard).
+- **[Switchya & Switchyard](https://switchya.com/)**: local coding workspace, desktop preview, and CLI for Codex, Claude Code, Antigravity, and API models, paired with an open-source Rust LLM gateway. [Source](https://github.com/ichikuruma22-star/switchyard).
 - **[RAM Raccoon](https://github.com/krutftw/ramraccoon)**: local memory diagnostics and approval-gated recovery for developers and coding agents. Open source.
+- **[OpenClaw VPS Hardening](https://github.com/krutftw/openclaw-vps-hardening)** & **[AgentPay Guard](https://github.com/krutftw/hedera-agentpay-guard)**: testable Ubuntu fail-closed hardening baseline, and signed Hedera x402 agent payment receipts.
