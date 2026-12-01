@@ -38,7 +38,7 @@ Verified on 23 November 2026, the [Immunefi profile](https://immunefi.com/profil
 
 ## Software & open source
 
-- **[Agent Hub](https://github.com/ichikuruma22-star/agent-hub)** (v2.4.0): local MCP and A2A room for coding agents with zero npm dependencies, SQLite WAL history, file leases, approval gates, OS-keychain secrets, git worktree isolation, budget limits, and setup for 34 clients and 28 model presets. [Interactive demo](https://ichikuruma22-star.github.io/agent-hub/) · Open source.
+- **[Agent Hub](https://github.com/ichikuruma22-star/agent-hub)** (v2.5.0): private local room for Claude, ChatGPT/Codex, Gemini, Cursor, and local models with 1-click in-app setup (34 apps, 28 model presets), Simple and Full workspace modes, SQLite WAL history, file leases, approval gates, OS-keychain secrets, git worktree isolation, and zero npm dependencies. [Interactive demo](https://ichikuruma22-star.github.io/agent-hub/) · Open source.
 - **[AskJohnno](https://askjohnno.com/)**: researched sports forecasts delivered privately through Telegram, with every settled result kept on a [public record](https://askjohnno.com/record). Owner and developer.
 - **[Bounty Operator](https://bountyoperator.com/)**: evidence-checked pre-submission review for bug bounty reports and smart contract findings, with file-and-line citations, counterarguments, SHA-256 review packets, and MCP agent tools. [Source](https://github.com/bountyoperator/bounty-operator).
 - **[PolyTraderBot](https://www.polytraderbot.com/)**: non-custodial Polymarket [trading terminal](https://terminal.polytraderbot.com/terminal/) with pre-trade cost previews and verified P&L cards, alongside six self-hosted trading bots. Owner and developer.
