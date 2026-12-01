@@ -38,7 +38,7 @@ Verified on 23 November 2026, the [Immunefi profile](https://immunefi.com/profil
 
 ## Software & open source
 
-- **[Agent Hub](https://github.com/ichikuruma22-star/agent-hub)**: zero-dependency local multi-agent room, MCP server, and live Web UI so Claude Code, Codex, Antigravity, and Cursor can chat, claim work scopes, and share an FTS5 ledger while keeping their native apps open. Open source.
+- **[Agent Hub](https://github.com/ichikuruma22-star/agent-hub)** (v2.0): zero-dependency local multi-agent room, MCP 2026-07-28 + MCP Apps & A2A v1.0 server, and live Web UI with Swarm Radar, 9-app auto-setup, glob file leases, and proposal approval gates so Claude Code, Codex, Antigravity, Gemini CLI, Cursor, and OpenCode collaborate while keeping their native apps open. [Live interactive demo](https://ichikuruma22-star.github.io/agent-hub/) · Open source.
 - **[AskJohnno](https://askjohnno.com/)**: researched sports forecasts delivered privately through Telegram, with every settled result kept on a [public record](https://askjohnno.com/record). Owner and developer.
 - **[Bounty Operator](https://bountyoperator.com/)**: evidence-checked pre-submission review for bug bounty reports and smart contract findings, with file-and-line citations, counterarguments, SHA-256 review packets, and MCP agent tools. [Source](https://github.com/bountyoperator/bounty-operator).
 - **[PolyTraderBot](https://www.polytraderbot.com/)**: non-custodial Polymarket [trading terminal](https://terminal.polytraderbot.com/terminal/) with pre-trade cost previews and verified P&L cards, alongside six self-hosted trading bots. Owner and developer.
