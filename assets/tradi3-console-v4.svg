@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="498" viewBox="0 0 1200 498" role="img" aria-labelledby="c4-t c4-d">
   <title id="c4-t">Tradi3 · Titanium Security &amp; Systems Console</title>
-  <desc id="c4-d">Animated dark-titanium operator console showing Kurt Landman's active software stack, published audit results, severity distribution across 44 paid Immunefi reports, and an invariant verification trace.</desc>
+  <desc id="c4-d">Live animated dark-titanium operator console with typing shell commands, animated severity distribution bars, scrolling Polymarket CLOB waveform, and live invariant trace sweep.</desc>
 
   <defs>
     <clipPath id="c4-frame"><rect x="0.5" y="0.5" width="1199" height="497" rx="14"/></clipPath>
+    <clipPath id="c4-wave"><rect x="748" y="186" width="430" height="46"/></clipPath>
     <linearGradient id="c4-top" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#141922"/>
       <stop offset="100%" stop-color="#0f131a"/>
@@ -18,8 +19,12 @@
     </linearGradient>
     <linearGradient id="c4-laser" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ed4037" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ff746c" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ff746c" stop-opacity="1"/>
       <stop offset="100%" stop-color="#ed4037" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="c4-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#090b0e"/>
+      <stop offset="100%" stop-color="#090b0e" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
@@ -27,78 +32,9 @@
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; fill: #e9eef3; }
     .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mut { fill: #8b95a2; } .dim { fill: #555f6d; }
-    .red { fill: #ff746c; } .red2 { fill: #ed4037; }
-    .amb { fill: #e8bf71; } .grn { fill: #5ad488; } .ice { fill: #9ecbff; }
+    .red { fill: #ff746c; } .amb { fill: #e8bf71; } .grn { fill: #5ad488; } .ice { fill: #9ecbff; }
     .s10 { font-size: 10.5px; } .s11 { font-size: 11.5px; } .s12 { font-size: 12.5px; }
-    .s13 { font-size: 13.2px; } .s14 { font-size: 14.5px; } .bold { font-weight: 700; }
-
-    /* Master shell loop: 24s */
-    .shell { animation: shellFade 24s linear infinite; }
-    @keyframes shellFade { 0%,96.5% { opacity: 1; } 99.3%,100% { opacity: 0; } }
-
-    .r0  { animation: r0  24s linear infinite; } @keyframes r0  { 0%,1.0%  { opacity: 0; } 1.1%,100%  { opacity: 1; } }
-    .r1  { animation: r1  24s linear infinite; } @keyframes r1  { 0%,2.2%  { opacity: 0; } 2.3%,100%  { opacity: 1; } }
-    .r2  { animation: r2  24s linear infinite; } @keyframes r2  { 0%,7.2%  { opacity: 0; } 7.3%,100%  { opacity: 1; } }
-    .r3  { animation: r3  24s linear infinite; } @keyframes r3  { 0%,10.6% { opacity: 0; } 10.7%,100% { opacity: 1; } }
-    .r4  { animation: r4  24s linear infinite; } @keyframes r4  { 0%,17.4% { opacity: 0; } 17.5%,100% { opacity: 1; } }
-    .r5  { animation: r5  24s linear infinite; } @keyframes r5  { 0%,18.8% { opacity: 0; } 18.9%,100% { opacity: 1; } }
-    .r6  { animation: r6  24s linear infinite; } @keyframes r6  { 0%,20.2% { opacity: 0; } 20.3%,100% { opacity: 1; } }
-    .r7  { animation: r7  24s linear infinite; } @keyframes r7  { 0%,21.6% { opacity: 0; } 21.7%,100% { opacity: 1; } }
-    .r8  { animation: r8  24s linear infinite; } @keyframes r8  { 0%,25.4% { opacity: 0; } 25.5%,100% { opacity: 1; } }
-    .r9  { animation: r9  24s linear infinite; } @keyframes r9  { 0%,34.8% { opacity: 0; } 34.9%,100% { opacity: 1; } }
-    .r10 { animation: r10 24s linear infinite; } @keyframes r10 { 0%,36.4% { opacity: 0; } 36.5%,100% { opacity: 1; } }
-    .r11 { animation: r11 24s linear infinite; } @keyframes r11 { 0%,38.0% { opacity: 0; } 38.1%,100% { opacity: 1; } }
-    .r12 { animation: r12 24s linear infinite; } @keyframes r12 { 0%,39.6% { opacity: 0; } 39.7%,100% { opacity: 1; } }
-    .r13 { animation: r13 24s linear infinite; } @keyframes r13 { 0%,42.4% { opacity: 0; } 42.5%,100% { opacity: 1; } }
-
-    /* Typed commands */
-    .cmd1 { animation: cmd1 24s linear infinite; }
-    @keyframes cmd1 { 0%,2.3% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(6,end); } 6.0%,100% { clip-path: inset(0 -2% 0 0); } }
-    .cmd2 { animation: cmd2 24s linear infinite; }
-    @keyframes cmd2 { 0%,10.7% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(16,end); } 16.4%,100% { clip-path: inset(0 -2% 0 0); } }
-    .cmd3 { animation: cmd3 24s linear infinite; }
-    @keyframes cmd3 { 0%,25.5% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(26,end); } 33.8%,100% { clip-path: inset(0 -2% 0 0); } }
-
-    .cur1 { animation: cur1 24s linear infinite; }
-    @keyframes cur1 { 0%,2.2% { opacity: 0; transform: translateX(0); } 2.3% { opacity: 1; transform: translateX(0); animation-timing-function: steps(6,end); } 6.0% { opacity: 1; transform: translateX(52px); } 6.6%,100% { opacity: 0; transform: translateX(52px); } }
-    .cur2 { animation: cur2 24s linear infinite; }
-    @keyframes cur2 { 0%,10.6% { opacity: 0; transform: translateX(0); } 10.7% { opacity: 1; transform: translateX(0); animation-timing-function: steps(16,end); } 16.4% { opacity: 1; transform: translateX(140px); } 17.0%,100% { opacity: 0; transform: translateX(140px); } }
-    .cur3 { animation: cur3 24s linear infinite; }
-    @keyframes cur3 { 0%,25.4% { opacity: 0; transform: translateX(0); } 25.5% { opacity: 1; transform: translateX(0); animation-timing-function: steps(26,end); } 33.8% { opacity: 1; transform: translateX(228px); } 34.4%,100% { opacity: 0; transform: translateX(228px); } }
-
-    .blink { animation: blink 1.04s linear infinite; }
-    @keyframes blink { 0%,49.9% { opacity: 1; } 50%,100% { opacity: 0; } }
-
-    .pulse { animation: pulse 2.2s ease-in-out infinite; }
-    @keyframes pulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
-
-    /* Bar sheen */
-    .barPulse { transform-box: fill-box; transform-origin: left center; animation: barBreathe 5.5s ease-in-out infinite alternate; }
-    @keyframes barBreathe { from { opacity: 0.84; } to { opacity: 1; } }
-
-    /* Trace sweep */
-    .sweep { animation: sweep 6s linear infinite; }
-    @keyframes sweep { 0%,24.9% { transform: translateY(0); } 25%,49.9% { transform: translateY(28px); } 50%,74.9% { transform: translateY(56px); } 75%,100% { transform: translateY(84px); } }
-    .trip { animation: trip 6s linear infinite; }
-    @keyframes trip { 0%,49% { opacity: 0.35; } 50%,53% { opacity: 1; } 54%,56% { opacity: 0.3; } 57%,74% { opacity: 1; } 75%,100% { opacity: 0.35; } }
-
-    /* Bottom tab + spinner */
-    .tab { animation: tab 8s linear infinite; }
-    @keyframes tab { 0%,24.9% { transform: translateX(0); } 25%,49.9% { transform: translateX(92px); } 50%,74.9% { transform: translateX(184px); } 75%,100% { transform: translateX(276px); } }
-    .sp { animation: spin 1.6s linear infinite; }
-    @keyframes spin { 0%,24.9% { opacity: 1; } 25%,100% { opacity: 0; } }
-    .laser { animation: laser 8s ease-in-out infinite; }
-    @keyframes laser { 0% { transform: translateX(-220px); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateX(1220px); opacity: 0; } }
-
-    @media (prefers-reduced-motion: reduce) {
-      .shell, .r0, .r1, .r2, .r3, .r4, .r5, .r6, .r7, .r8, .r9, .r10, .r11, .r12, .r13,
-      .cmd1, .cmd2, .cmd3, .cur1, .cur2, .cur3, .blink, .pulse, .barPulse, .sweep, .trip, .tab, .sp, .laser {
-        animation: none;
-        opacity: 1;
-        clip-path: none;
-      }
-      .cur1, .cur2, .cur3 { opacity: 0; }
-    }
+    .s14 { font-size: 14.5px; } .bold { font-weight: 700; }
   </style>
 
   <!-- Chassis -->
@@ -106,7 +42,9 @@
     <rect width="1200" height="498" fill="#090b0e"/>
     <rect width="1200" height="40" fill="url(#c4-top)"/>
     <rect x="0" y="452" width="1200" height="46" fill="#0e1218"/>
-    <rect x="0" y="39" width="220" height="1.5" fill="url(#c4-laser)" class="laser"/>
+    <rect x="-240" y="38.5" width="240" height="2" fill="url(#c4-laser)">
+      <animate attributeName="x" from="-240" to="1240" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="497" rx="14" fill="none" stroke="#242b36"/>
   <line x1="0" y1="40.5" x2="1200" y2="40.5" stroke="#202630"/>
@@ -115,156 +53,205 @@
   <line x1="727" y1="248.5" x2="1200" y2="248.5" stroke="#1d232d"/>
 
   <!-- Titlebar -->
-  <circle cx="24" cy="20" r="5" fill="#ed4037" opacity="0.88"/>
+  <circle cx="24" cy="20" r="5" fill="#ed4037" opacity="0.9"/>
   <circle cx="42" cy="20" r="5" fill="#323a46"/>
   <circle cx="60" cy="20" r="5" fill="#232a34"/>
   <text x="82" y="24" class="s11 mut">tradi3@perth — tmux · security-workspace</text>
-  <circle cx="1038" cy="20" r="3.5" fill="#ff746c" class="pulse"/>
+  <circle cx="1038" cy="20" r="3.6" fill="#ff746c">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
   <text x="1049" y="24" class="s11 red bold">ACTIVE</text>
   <text x="1182" y="24" class="s11 dim" text-anchor="end">AWST · UTC+8</text>
 
-  <!-- ================= LEFT PANE: OPERATOR SHELL ================= -->
-  <g class="shell">
-    <g class="r0">
-      <text x="22" y="76" class="sans bold" font-size="22" letter-spacing="2.4" fill="#f3f6f9">TRADI3<tspan fill="#ff746c">_</tspan></text>
-      <text x="148" y="75" class="s12 dim">// adversarial research &amp; engineering</text>
-      <text x="22" y="97" class="s11 mut">read → model → fuzz → prove · public verified record only</text>
-      <line x1="22" y1="111" x2="704" y2="111" stroke="#1d232d"/>
-    </g>
+  <!-- LEFT PANE: SMIL-ANIMATED OPERATOR SHELL (16s snappy loop) -->
+  <g>
+    <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;0.94;0.985;1" dur="16s" repeatCount="indefinite"/>
 
-    <!-- $ whoami -->
-    <g class="r1">
+    <text x="22" y="76" class="sans bold" font-size="22" letter-spacing="2.4" fill="#f3f6f9">TRADI3<tspan fill="#ff746c">_</tspan></text>
+    <text x="148" y="75" class="s12 dim">// adversarial research &amp; engineering</text>
+    <text x="22" y="97" class="s11 mut">read → model → fuzz → prove · public verified record only</text>
+    <line x1="22" y1="111" x2="704" y2="111" stroke="#1d232d"/>
+
+    <!-- cmd 1: whoami -->
+    <g>
       <text x="22" y="139" class="s14"><tspan class="red">tradi3</tspan><tspan class="dim">@lab</tspan><tspan class="mut">:~$ </tspan></text>
-      <text x="144" y="139" class="s14 cmd1" textLength="52" lengthAdjust="spacingAndGlyphs">whoami</text>
-      <g class="cur1"><rect x="144" y="126" width="8" height="16" fill="#ff746c" opacity="0.95"/></g>
+      <text x="144" y="139" class="s14">whoami</text>
+      <rect x="144" y="125" width="58" height="19" fill="#090b0e">
+        <animate attributeName="x" values="144;144;202;202" keyTimes="0;0.03;0.10;1" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="58;58;0;0" keyTimes="0;0.03;0.10;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="144" y="126" width="8" height="16" fill="#ff746c">
+        <animate attributeName="x" values="144;144;202;202" keyTimes="0;0.03;0.10;1" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;0.03;0.11;0.12;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <text x="22" y="163" class="s12 mut r2">kurt landman · smart contract auditor &amp; systems developer · perth, au</text>
+    <text x="22" y="163" class="s12 mut">kurt landman · smart contract auditor &amp; systems developer · perth, au
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.12;0.13;1" dur="16s" repeatCount="indefinite"/>
+    </text>
 
     <!-- cmd 2: stack active -->
-    <g class="r3">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.15;0.16;1" dur="16s" repeatCount="indefinite"/>
       <text x="22" y="193" class="s14"><tspan class="red">tradi3</tspan><tspan class="dim">@lab</tspan><tspan class="mut">:~$ </tspan></text>
-      <text x="144" y="193" class="s14 cmd2" textLength="140" lengthAdjust="spacingAndGlyphs">./stack --active</text>
-      <g class="cur2"><rect x="144" y="180" width="8" height="16" fill="#ff746c" opacity="0.95"/></g>
+      <text x="144" y="193" class="s14">./stack --active</text>
+      <rect x="144" y="179" width="150" height="19" fill="#090b0e">
+        <animate attributeName="x" values="144;144;294;294" keyTimes="0;0.17;0.28;1" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="150;150;0;0" keyTimes="0;0.17;0.28;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="144" y="180" width="8" height="16" fill="#ff746c">
+        <animate attributeName="x" values="144;144;294;294" keyTimes="0;0.17;0.28;1" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.16;0.17;0.29;0.30;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <g class="r4">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.30;0.31;1" dur="16s" repeatCount="indefinite"/>
       <text x="34" y="218" class="s12 bold" fill="#f3f6f9">agent-hub</text>
       <text x="194" y="218" class="s12 mut">local multi-agent rooms · Tauri v2 · 45 MCP</text>
       <text x="704" y="218" class="s11 red" text-anchor="end">[ v4.0.0 ]</text>
     </g>
-    <g class="r5">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.33;0.34;1" dur="16s" repeatCount="indefinite"/>
       <text x="34" y="241" class="s12 bold" fill="#f3f6f9">bounty-operator</text>
       <text x="194" y="241" class="s12 mut">evidence-checked report review · SHA-256</text>
       <text x="704" y="241" class="s11 grn" text-anchor="end">[ LIVE ]</text>
     </g>
-    <g class="r6">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.36;0.37;1" dur="16s" repeatCount="indefinite"/>
       <text x="34" y="264" class="s12 bold" fill="#f3f6f9">polytraderbot</text>
       <text x="194" y="264" class="s12 mut">non-custodial Polymarket terminal · 6 bots</text>
       <text x="704" y="264" class="s11 grn" text-anchor="end">[ LIVE ]</text>
     </g>
-    <g class="r7">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.39;0.40;1" dur="16s" repeatCount="indefinite"/>
       <text x="34" y="287" class="s12 bold" fill="#f3f6f9">askjohnno</text>
       <text x="194" y="287" class="s12 mut">sports forecasts · public settled ledger</text>
       <text x="704" y="287" class="s11 ice" text-anchor="end">[ PUBLIC ]</text>
     </g>
 
     <!-- cmd 3: audit ledger public -->
-    <g class="r8">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.43;0.44;1" dur="16s" repeatCount="indefinite"/>
       <text x="22" y="318" class="s14"><tspan class="red">tradi3</tspan><tspan class="dim">@lab</tspan><tspan class="mut">:~$ </tspan></text>
-      <text x="144" y="318" class="s14 cmd3" textLength="228" lengthAdjust="spacingAndGlyphs">audit --ledger --published</text>
-      <g class="cur3"><rect x="144" y="305" width="8" height="16" fill="#ff746c" opacity="0.95"/></g>
+      <text x="144" y="318" class="s14">audit --ledger --published</text>
+      <rect x="144" y="304" width="240" height="19" fill="#090b0e">
+        <animate attributeName="x" values="144;144;384;384" keyTimes="0;0.45;0.58;1" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="240;240;0;0" keyTimes="0;0.45;0.58;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="144" y="305" width="8" height="16" fill="#ff746c">
+        <animate attributeName="x" values="144;144;384;384" keyTimes="0;0.45;0.58;1" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.44;0.45;0.59;0.60;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <g class="r9">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.60;0.61;1" dur="16s" repeatCount="indefinite"/>
       <text x="34" y="343" class="s12"><tspan class="red bold">[CRIT×17]</tspan><tspan class="mut"> ens-renewal-normalization </tspan><tspan class="dim">→</tspan><tspan fill="#f3f6f9"> 15th/186</tspan><tspan class="mut"> · top crit count</tspan></text>
     </g>
-    <g class="r10">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.63;0.64;1" dur="16s" repeatCount="indefinite"/>
       <text x="34" y="366" class="s12"><tspan class="red bold">[CRIT×3] </tspan><tspan class="mut"> plether-vpi-rebate-nav    </tspan><tspan class="dim">→</tspan><tspan fill="#f3f6f9"> 15 paid </tspan><tspan class="mut"> · immunefi nov 26</tspan></text>
     </g>
-    <g class="r11">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.66;0.67;1" dur="16s" repeatCount="indefinite"/>
       <text x="34" y="389" class="s12"><tspan class="amb bold">[HIGH×2] </tspan><tspan class="mut"> firelight-vault-accounting</tspan><tspan class="dim">→</tspan><tspan fill="#f3f6f9"> 2nd/133 </tspan><tspan class="mut"> · immunefi podium</tspan></text>
     </g>
-    <g class="r12">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.69;0.70;1" dur="16s" repeatCount="indefinite"/>
       <text x="34" y="412" class="s12"><tspan class="red bold">[CRIT×1] </tspan><tspan class="mut"> quantus-high-sec-policy   </tspan><tspan class="dim">→</tspan><tspan fill="#f3f6f9"> 8th/65  </tspan><tspan class="mut"> · substrate rust</tspan></text>
     </g>
 
-    <!-- Idle cursor -->
-    <g class="r13">
+    <!-- Blinking idle cursor -->
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.72;0.73;1" dur="16s" repeatCount="indefinite"/>
       <text x="22" y="438" class="s14"><tspan class="red">tradi3</tspan><tspan class="dim">@lab</tspan><tspan class="mut">:~$ </tspan></text>
-      <rect x="144" y="425" width="8" height="15" fill="#ff746c" class="blink"/>
+      <rect x="144" y="425" width="8" height="15" fill="#ff746c">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="0.9s" repeatCount="indefinite"/>
+      </rect>
       <text x="164" y="438" class="s11 dim">tradi3.com/findings.json · 17 public write-ups</text>
     </g>
   </g>
 
-  <!-- ================= RIGHT TOP: SEVERITY TELEMETRY ================= -->
+  <!-- RIGHT TOP: ANIMATED SEVERITY BARS + LIVE CLOB STREAM -->
   <text x="748" y="66" class="s11 bold mut" letter-spacing="0.9">SEVERITY DISTRIBUTION</text>
-  <text x="1178" y="66" class="s11 red" text-anchor="end">44 PAID</text>
+  <text x="1178" y="66" class="s11 red bold" text-anchor="end">44 PAID · $6,473</text>
   <line x1="748" y1="78" x2="1178" y2="78" stroke="#1d232d"/>
 
-  <!-- Critical (21/44) -->
-  <text x="748" y="103" class="s11 red bold">CRITICAL</text>
-  <rect x="836" y="93" width="276" height="11" rx="3" fill="#151921"/>
-  <rect x="836" y="93" width="232" height="11" rx="3" fill="url(#c4-redbar)" class="barPulse"/>
-  <text x="1178" y="103" class="s11 bold" text-anchor="end" fill="#f3f6f9">21</text>
+  <text x="748" y="102" class="s11 red bold">CRITICAL</text>
+  <rect x="836" y="92" width="276" height="10" rx="2" fill="#151921"/>
+  <rect x="836" y="92" width="232" height="10" rx="2" fill="url(#c4-redbar)">
+    <animate attributeName="width" values="18;232;232;218;232" keyTimes="0;0.14;0.82;0.91;1" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="1178" y="102" class="s11 bold" text-anchor="end" fill="#f3f6f9">21</text>
 
-  <!-- High (10/44) -->
-  <text x="748" y="131" class="s11 amb bold">HIGH</text>
-  <rect x="836" y="121" width="276" height="11" rx="3" fill="#151921"/>
-  <rect x="836" y="121" width="111" height="11" rx="3" fill="url(#c4-ambbar)"/>
-  <text x="1178" y="131" class="s11 bold" text-anchor="end" fill="#f3f6f9">10</text>
+  <text x="748" y="124" class="s11 amb bold">HIGH</text>
+  <rect x="836" y="114" width="276" height="10" rx="2" fill="#151921"/>
+  <rect x="836" y="114" width="111" height="10" rx="2" fill="url(#c4-ambbar)">
+    <animate attributeName="width" values="12;111;111;104;111" keyTimes="0;0.18;0.82;0.91;1" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="1178" y="124" class="s11 bold" text-anchor="end" fill="#f3f6f9">10</text>
 
-  <!-- Medium (6/44) -->
-  <text x="748" y="159" class="s11 ice bold">MEDIUM</text>
-  <rect x="836" y="149" width="276" height="11" rx="3" fill="#151921"/>
-  <rect x="836" y="149" width="67" height="11" rx="3" fill="#6b96c7"/>
-  <text x="1178" y="159" class="s11 bold" text-anchor="end" fill="#f3f6f9">06</text>
+  <text x="748" y="146" class="s11 ice bold">MEDIUM</text>
+  <rect x="836" y="136" width="276" height="10" rx="2" fill="#151921"/>
+  <rect x="836" y="136" width="67" height="10" rx="2" fill="#6b96c7">
+    <animate attributeName="width" values="10;67;67;62;67" keyTimes="0;0.22;0.82;0.91;1" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="1178" y="146" class="s11 bold" text-anchor="end" fill="#f3f6f9">06</text>
 
-  <!-- Low (4/44) -->
-  <text x="748" y="187" class="s11 mut bold">LOW</text>
-  <rect x="836" y="177" width="276" height="11" rx="3" fill="#151921"/>
-  <rect x="836" y="177" width="44" height="11" rx="3" fill="#5b6675"/>
-  <text x="1178" y="187" class="s11 bold" text-anchor="end" fill="#c7d0da">04</text>
+  <text x="748" y="168" class="s11 mut bold">LOW / INS</text>
+  <rect x="836" y="158" width="276" height="10" rx="2" fill="#151921"/>
+  <rect x="836" y="158" width="77" height="10" rx="2" fill="#525d6c">
+    <animate attributeName="width" values="10;77;77;72;77" keyTimes="0;0.26;0.82;0.91;1" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="1178" y="168" class="s11 bold" text-anchor="end" fill="#c7d0da">4+3</text>
 
-  <!-- Insight (3/44) -->
-  <text x="748" y="215" class="s11 dim bold">INSIGHT</text>
-  <rect x="836" y="205" width="276" height="11" rx="3" fill="#151921"/>
-  <rect x="836" y="205" width="33" height="11" rx="3" fill="#3a4350"/>
-  <text x="1178" y="215" class="s11 bold" text-anchor="end" fill="#8b95a2">03</text>
+  <!-- Live scrolling CLOB telemetry waveform -->
+  <g clip-path="url(#c4-wave)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-215 0" dur="4.5s" repeatCount="indefinite"/>
+      <path d="M748 216 L770 210 L792 218 L814 202 L836 212 L858 196 L880 205 L902 192 L924 208 L946 200 L963 216 L985 210 L1007 218 L1029 202 L1051 212 L1073 196 L1095 205 L1117 192 L1139 208 L1161 200 L1178 216 L1200 210 L1222 218 L1244 202 L1266 212 L1288 196 L1310 205 L1332 192 L1354 208 L1376 200 L1393 216" fill="none" stroke="#ff746c" stroke-width="1.6" opacity="0.85"/>
+    </g>
+    <rect x="748" y="186" width="26" height="46" fill="url(#c4-fade)"/>
+  </g>
+  <text x="748" y="241" class="s10 dim">Immunefi verified 14 Dec 2026 · includes accepted duplicates</text>
 
-  <text x="748" y="238" class="s10 dim">Immunefi verified 14 Dec 2026 · includes accepted duplicates</text>
-
-  <!-- ================= RIGHT BOTTOM: INVARIANT TRACE ================= -->
+  <!-- RIGHT BOTTOM: LIVE INVARIANT TRACE SWEEP -->
   <text x="748" y="274" class="s11 bold mut" letter-spacing="0.9">INVARIANT TRACE · FOUNDRY</text>
-  <text x="1178" y="274" class="s10 dim" text-anchor="end">STATEFUL</text>
+  <text x="1178" y="274" class="s10 red" text-anchor="end">STATEFUL FUZZ</text>
   <line x1="748" y1="286" x2="1178" y2="286" stroke="#1d232d"/>
 
-  <rect x="742" y="294" width="442" height="25" rx="5" fill="#ed4037" opacity="0.12" class="sweep"/>
+  <rect x="742" y="294" width="442" height="25" rx="5" fill="#ed4037" opacity="0.16" stroke="#ff746c" stroke-opacity="0.45">
+    <animate attributeName="y" values="294;294;322;322;350;350;378;378;294" keyTimes="0;0.22;0.25;0.47;0.50;0.72;0.75;0.97;1" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
   <text x="752" y="311" class="s12"><tspan class="red">→</tspan><tspan fill="#f3f6f9"> vault.executeRebate(vpiDelta)</tspan></text>
   <text x="768" y="339" class="s12 mut">├ oracle.normalize(scale)</text>
   <text x="1176" y="339" class="s11 ice" text-anchor="end">Δ e8/e18</text>
   <text x="768" y="367" class="s12 mut">├ assert(shares &lt;= nav)</text>
-  <text x="1176" y="367" class="s11 red bold trip" text-anchor="end">✗ BROKEN</text>
+  <text x="1176" y="367" class="s11 red bold" text-anchor="end">✗ BROKEN
+    <animate attributeName="opacity" values="0.35;0.35;1;0.25;1;0.35" keyTimes="0;0.49;0.52;0.58;0.64;0.76" dur="4.8s" repeatCount="indefinite"/>
+  </text>
   <text x="768" y="395" class="s12 mut">└ poc.replay() → report</text>
-  <text x="1176" y="395" class="s11 grn bold" text-anchor="end">✓ VERIFIED</text>
+  <text x="1176" y="395" class="s11 grn bold" text-anchor="end">✓ VERIFIED
+    <animate attributeName="opacity" values="0.4;0.4;1;1;0.4" keyTimes="0;0.74;0.76;0.96;1" dur="4.8s" repeatCount="indefinite"/>
+  </text>
 
   <line x1="748" y1="414" x2="1178" y2="414" stroke="#1d232d"/>
   <text x="748" y="435" class="s10 mut">Immunefi #67 · Cantina · Sherlock ·</text>
   <text x="1178" y="435" class="s10 red" text-anchor="end">tradi3.com/reports</text>
 
-  <!-- ================= TMUX STATUS BAR ================= -->
+  <!-- TMUX STATUS BAR WITH SLIDING ACTIVE TAB -->
   <g>
-    <rect x="16" y="463" width="84" height="24" rx="5" fill="#ed4037" opacity="0.18" class="tab"/>
-    <rect x="16.5" y="463.5" width="83" height="23" rx="5" fill="none" stroke="#ff746c" opacity="0.65" class="tab"/>
+    <rect x="16" y="463" width="84" height="24" rx="5" fill="#ed4037" opacity="0.22" stroke="#ff746c" stroke-opacity="0.75">
+      <animate attributeName="x" values="16;16;108;108;200;200;292;292;16" keyTimes="0;0.22;0.25;0.47;0.50;0.72;0.75;0.97;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
     <text x="58"  y="479" class="s11 bold" text-anchor="middle">0:read</text>
     <text x="150" y="479" class="s11 mut"  text-anchor="middle">1:model</text>
     <text x="242" y="479" class="s11 mut"  text-anchor="middle">2:fuzz</text>
     <text x="334" y="479" class="s11 mut"  text-anchor="middle">3:prove</text>
   </g>
 
-  <g class="s11">
-    <text x="900" y="479" class="red sp" text-anchor="middle">|</text>
-    <text x="900" y="479" class="red sp" text-anchor="middle" style="animation-delay:-1.2s">/</text>
-    <text x="900" y="479" class="red sp" text-anchor="middle" style="animation-delay:-0.8s">—</text>
-    <text x="900" y="479" class="red sp" text-anchor="middle" style="animation-delay:-0.4s">\</text>
-  </g>
-  <text x="918" y="479" class="s11 mut">immunefi #67 · 44 paid ·</text>
+  <!-- Rotating live pulse indicator -->
+  <circle cx="896" cy="475" r="3.5" fill="#ff746c">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="910" y="479" class="s11 mut">immunefi #67 · 44 paid ·</text>
   <text x="1182" y="479" class="s11 red bold" text-anchor="end">tradi3.com</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="592" height="196" viewBox="0 0 592 196" role="img" aria-labelledby="ah-t ah-d">
   <title id="ah-t">Agent Hub v4.0.0 — Multi-Agent Workspace</title>
-  <desc id="ah-d">Private local room and engineering harness for Claude, Codex, Gemini, Cursor and local models. Tauri v2, 45 MCP tools, zero npm dependencies.</desc>
+  <desc id="ah-d">Animated multi-agent routing card for Agent Hub v4.0.0.</desc>
   <defs>
     <linearGradient id="ah-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#141922"/>
@@ -10,58 +10,53 @@
   <style>
     .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
-    .flow { stroke-dasharray: 8 18; animation: flow 2.1s linear infinite; }
-    @keyframes flow { from { stroke-dashoffset: 52; } to { stroke-dashoffset: 0; } }
-    .pulse { animation: pulse 2.2s ease-in-out infinite; }
-    @keyframes pulse { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { .flow, .pulse { animation: none; } }
   </style>
 
   <rect x="0.5" y="0.5" width="591" height="195" rx="14" fill="url(#ah-bg)" stroke="#29313d"/>
-  <line x1="18" y1="1" x2="144" y2="1" stroke="#ed4037" stroke-width="2"/>
+  <rect x="18" y="0.5" width="110" height="2.5" fill="#ff6b63">
+    <animate attributeName="x" values="18;464;18" dur="5.2s" repeatCount="indefinite"/>
+  </rect>
 
-  <!-- Top header row -->
   <text x="20" y="28" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#ff746c">MULTI-AGENT WORKSPACE · OPEN SOURCE</text>
-  <rect x="498" y="13" width="74" height="22" rx="11" fill="#231416" stroke="#ff746c" stroke-opacity="0.45"/>
+  <rect x="498" y="13" width="74" height="22" rx="11" fill="#231416" stroke="#ff746c" stroke-opacity="0.6"/>
   <text x="535" y="27.5" class="mono" font-size="10" font-weight="700" text-anchor="middle" fill="#ff9892">v4.0.0</text>
 
-  <!-- Schematic bay -->
   <rect x="20" y="42" width="552" height="58" rx="9" fill="#090b0e" stroke="#1e2530"/>
-  <!-- Left agent nodes -->
   <rect x="34" y="49" width="84" height="13" rx="3" fill="#131821" stroke="#2d3644"/>
   <text x="76" y="58.5" class="mono" font-size="8.5" text-anchor="middle" fill="#929da8">Claude Code</text>
-  <rect x="34" y="64.5" width="84" height="13" rx="3" fill="#201315" stroke="#ff746c" stroke-opacity="0.7"/>
+  <rect x="34" y="64.5" width="84" height="13" rx="3" fill="#201315" stroke="#ff746c" stroke-opacity="0.8"/>
   <text x="76" y="74" class="mono" font-size="8.5" text-anchor="middle" fill="#f3f6f9">Codex / GPT</text>
   <rect x="34" y="80" width="84" height="13" rx="3" fill="#131821" stroke="#2d3644"/>
   <text x="76" y="89.5" class="mono" font-size="8.5" text-anchor="middle" fill="#929da8">Gemini / Local</text>
 
-  <!-- Routing bus -->
-  <path d="M118 55.5 H150 V71 H196" fill="none" stroke="#2a323e" stroke-width="1.4"/>
-  <path d="M118 71 H196" fill="none" stroke="#2a323e" stroke-width="1.4"/>
-  <path d="M118 71 H196" fill="none" stroke="#ff746c" stroke-width="2" class="flow"/>
-  <path d="M118 86.5 H150 V71" fill="none" stroke="#2a323e" stroke-width="1.4"/>
+  <!-- Signal rails + glowing traveling packets -->
+  <path id="ah-p1" d="M118 55.5 H150 V71 H196" fill="none" stroke="#2a323e" stroke-width="1.5"/>
+  <path id="ah-p2" d="M118 71 H196" fill="none" stroke="#2a323e" stroke-width="1.5"/>
+  <path id="ah-p3" d="M118 86.5 H150 V71 H196" fill="none" stroke="#2a323e" stroke-width="1.5"/>
+  <circle r="3.4" fill="#ff746c"><animateMotion dur="1.7s" repeatCount="indefinite" path="M118 55.5 H150 V71 H196"/></circle>
+  <circle r="3.6" fill="#ffffff"><animateMotion dur="1.4s" begin="0.4s" repeatCount="indefinite" path="M118 71 H196"/></circle>
+  <circle r="3.4" fill="#e8bf71"><animateMotion dur="1.9s" begin="0.8s" repeatCount="indefinite" path="M118 86.5 H150 V71 H196"/></circle>
 
-  <!-- Central Hub box -->
   <rect x="196" y="51" width="168" height="40" rx="6" fill="#211315" stroke="#ff746c"/>
-  <circle cx="212" cy="65" r="3" fill="#ff746c" class="pulse"/>
+  <circle cx="212" cy="65" r="3.2" fill="#ff746c">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
   <text x="223" y="68" class="mono" font-size="10.5" font-weight="700" fill="#f3f6f9">AGENT HUB ROOMS</text>
   <text x="210" y="82.5" class="mono" font-size="8.5" fill="#ff9d97">45 MCP · @WAKE · TAURI v2</text>
 
-  <!-- Right bus -->
-  <path d="M364 71 H406" fill="none" stroke="#2a323e" stroke-width="1.4"/>
-  <path d="M364 71 H406" fill="none" stroke="#ff746c" stroke-width="2" class="flow"/>
+  <line x1="364" y1="71" x2="406" y2="71" stroke="#2a323e" stroke-width="1.6"/>
+  <circle cy="71" r="3.5" fill="#5ad488">
+    <animate attributeName="cx" values="364;406" dur="1.1s" repeatCount="indefinite"/>
+  </circle>
 
-  <!-- Right capability box -->
   <rect x="406" y="51" width="152" height="40" rx="6" fill="#121720" stroke="#2a323e"/>
   <text x="420" y="68" class="mono" font-size="9.5" font-weight="700" fill="#e9eef3">ROSTERS · GIT DIFF</text>
   <text x="420" y="82.5" class="mono" font-size="8.5" fill="#8b95a2">FILE LEASES · 0 NPM DEPS</text>
 
-  <!-- Copy -->
   <text x="20" y="128" class="sans" font-size="18.5" font-weight="700" fill="#f3f6f9">Agent Hub</text>
   <text x="20" y="149" class="sans" font-size="12.5" fill="#929da8">Private local room &amp; engineering harness for Claude, Codex, Gemini, Cursor &amp; local</text>
   <text x="20" y="166" class="sans" font-size="12.5" fill="#929da8">models — per-channel rosters, 4-layer @mention auto-wake, worktrees &amp; keychain.</text>
 
-  <!-- Footer -->
   <text x="20" y="185" class="mono" font-size="10" fill="#6f7a88">github.com/ichikuruma22-star/agent-hub</text>
   <text x="572" y="185" class="mono" font-size="10.5" font-weight="700" text-anchor="end" fill="#ff746c">OPEN REPO ↗</text>
 </svg>

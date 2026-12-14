@@ -1,14 +1,11 @@
 <div align="center">
 
 <a href="https://tradi3.com/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tradi3-titanium-still.png?v=tron">
-    <img src="assets/tradi3-titanium.webp?v=tron" alt="Tradi3 · Kurt Landman. Smart contract security and software development. A titanium T3 sculpture with red light trails." width="1200">
-  </picture>
+  <img src="assets/tradi3-titanium.webp?v=tron" alt="Tradi3 · Kurt Landman. Smart contract security and software development. A titanium T3 sculpture with red light trails." width="1200">
 </a>
 
 <a href="https://immunefi.com/profile/Tradi3/">
-  <img src="assets/tradi3-telemetry-bar.svg" alt="Tradi3 verified telemetry: Immunefi #67 all time, #56 in 2026, 44 published paid reports, 2nd Firelight, 8th Quantus, 17 public write-ups." width="1200">
+  <img src="assets/tradi3-telemetry-bar.svg?v=2" alt="Tradi3 verified telemetry: Immunefi #67 all time, #56 in 2026, 44 published paid reports, 2nd Firelight, 8th Quantus, 17 public write-ups." width="1200">
 </a>
 
 <p>
@@ -23,7 +20,7 @@
 </p>
 
 <a href="https://tradi3.com/reports/">
-  <img src="assets/tradi3-console-v4.svg" alt="Tradi3 dark-titanium operator console showing active software stack, published competition results, severity distribution across 44 paid Immunefi reports, and an invariant trace." width="1200">
+  <img src="assets/tradi3-console-v4.svg?v=2" alt="Tradi3 dark-titanium operator console showing active software stack, published competition results, severity distribution across 44 paid Immunefi reports, and an invariant trace." width="1200">
 </a>
 
 </div>
@@ -33,7 +30,7 @@
 ## Security Research & Attack Surfaces
 
 <div align="center">
-  <img src="assets/tradi3-surfaces.svg" alt="Core security audit surfaces: EVM and DeFi math, Rust and L1/L2 runtimes, and wallets, signing and parsers." width="1200">
+  <img src="assets/tradi3-surfaces.svg?v=2" alt="Core security audit surfaces: EVM and DeFi math, Rust and L1/L2 runtimes, and wallets, signing and parsers." width="1200">
 </div>
 
 <br />
@@ -89,12 +86,12 @@ Full archive: [tradi3.com/reports/#archive](https://tradi3.com/reports/#archive)
 ## Flagship Software & Open Source
 
 <p align="center">
-  <a href="https://github.com/ichikuruma22-star/agent-hub"><img src="assets/card-agent-hub.svg" width="49%" alt="Agent Hub v4.0.0 — Multi-agent local workspace with Rust Tauri v2 desktop app, 45 MCP tools, per-channel rosters and file leases." /></a>
-  <a href="https://bountyoperator.com/"><img src="assets/card-bounty-operator.svg" width="49%" alt="Bounty Operator — Evidence-checked pre-submission review for bug bounty reports and smart contract findings." /></a>
+  <a href="https://github.com/ichikuruma22-star/agent-hub"><img src="assets/card-agent-hub.svg?v=2" width="49%" alt="Agent Hub v4.0.0 — Multi-agent local workspace with Rust Tauri v2 desktop app, 45 MCP tools, per-channel rosters and file leases." /></a>
+  <a href="https://bountyoperator.com/"><img src="assets/card-bounty-operator.svg?v=2" width="49%" alt="Bounty Operator — Evidence-checked pre-submission review for bug bounty reports and smart contract findings." /></a>
 </p>
 <p align="center">
-  <a href="https://www.polytraderbot.com/"><img src="assets/card-polytraderbot.svg" width="49%" alt="PolyTraderBot — Non-custodial Polymarket trading terminal and six self-hosted bots." /></a>
-  <a href="https://askjohnno.com/"><img src="assets/card-askjohnno.svg" width="49%" alt="AskJohnno — Researched sports forecasts delivered through Telegram with a public settled ledger." /></a>
+  <a href="https://www.polytraderbot.com/"><img src="assets/card-polytraderbot.svg?v=2" width="49%" alt="PolyTraderBot — Non-custodial Polymarket trading terminal and six self-hosted bots." /></a>
+  <a href="https://askjohnno.com/"><img src="assets/card-askjohnno.svg?v=2" width="49%" alt="AskJohnno — Researched sports forecasts delivered through Telegram with a public settled ledger." /></a>
 </p>
 
 | Project | Category | Summary | Links |
@@ -121,6 +118,6 @@ Full archive: [tradi3.com/reports/#archive](https://tradi3.com/reports/#archive)
 
 <div align="center">
   <a href="https://tradi3.com/#audit">
-    <img src="assets/tradi3-footer.svg" alt="Tradi3 · Independent smart contract audits and systems engineering · Perth, Western Australia · hello@tradi3.com" width="1200">
+    <img src="assets/tradi3-footer.svg?v=2" alt="Tradi3 · Independent smart contract audits and systems engineering · Perth, Western Australia · hello@tradi3.com" width="1200">
   </a>
 </div>
