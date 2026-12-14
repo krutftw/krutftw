@@ -22,6 +22,7 @@ I review DeFi contracts, blockchain runtimes, and wallet/signing systems, focusi
 
 | Competition | Result | Placement | Public record |
 | --- | --- | --- | --- |
+| Plether | 3 Critical · 6 High · 1 Medium · 3 Low | 24th | [Immunefi](https://immunefi.com/audit-competition/plether/leaderboard) |
 | ENS | 17 Critical · 1 High · 4 Medium · 1 Low | **15th of 186 listed researchers** | [Immunefi](https://immunefi.com/audit-competition/audit-competition-ens/leaderboard/) |
 | Firelight | 2 High | **2nd of 133** | [Immunefi](https://immunefi.com/audit-competition/audit-comp-firelight-1/leaderboard/) |
 | Quantus | 1 Critical · 1 High | **8th of 65** | [Immunefi](https://immunefi.com/audit-competition/audit-comp-quantus/leaderboard/) |
@@ -30,11 +31,11 @@ I review DeFi contracts, blockchain runtimes, and wallet/signing systems, focusi
 | Base Azul | 1 Medium | 53rd | [Immunefi](https://immunefi.com/audit-competition/audit-comp-base-azul/leaderboard/) |
 | Morpho Midnight | 1 Low | — | [Cantina](https://cantina.xyz/code/4679e0fa-85f7-4ea5-8827-ee6c70bdee6b/findings/652) |
 
-ENS credits **23 valid submissions: 1 Chief and 22 duplicates**, plus 1 separate Insight. The **17 Critical-rated submissions** are the highest Critical count among the leaderboard's 186 listed researchers. These counts include duplicates and do not represent unique vulnerabilities.
+ENS credits **23 valid submissions: 1 Chief and 22 duplicates**, plus 1 separate Insight (the **17 Critical-rated submissions** are the highest Critical count among the leaderboard's 186 listed researchers). Plether credits **13 valid scored submissions plus 2 standalone Insights** (15 published paid reports). These counts include duplicates and do not represent unique vulnerabilities.
 
-Verified on 23 November 2026, the [Immunefi profile](https://immunefi.com/profile/Tradi3/) lists **Top Ranked (#82 all time, #61 in 2026)**, with **29 published paid audit competition reports (18 Critical, 4 High, 5 Medium, 1 Low, 1 Insight)** across the published competitions above and **$5,946** in paid earnings. Only publicly published competitions are listed here; totals include accepted duplicate reports.
+Verified on 14 December 2026, the [Immunefi profile](https://immunefi.com/profile/Tradi3/) lists **Top Ranked (#67 all time, #56 in 2026)**, with **44 published paid audit competition reports (21 Critical, 10 High, 6 Medium, 4 Low, 3 Insight)** across the published competitions above and **$6,473** in total paid earnings. Only publicly published competitions are listed here; totals include accepted duplicate reports.
 
-[All 11 public write-ups](https://tradi3.com/reports/#archive) · [Machine-readable index (JSON)](https://tradi3.com/findings.json) · [Revert Finance High write-up](https://github.com/krutftw/audit-portfolio/blob/main/findings/2026-04-revert-finance-stableswap-hooks.md)
+[All 17 public write-ups](https://tradi3.com/reports/#archive) · [Machine-readable index (JSON)](https://tradi3.com/findings.json) · [Plether Perps write-up](https://github.com/krutftw/audit-portfolio/blob/main/findings/2026-11-plether-perps.md) · [Revert Finance High write-up](https://github.com/krutftw/audit-portfolio/blob/main/findings/2026-04-revert-finance-stableswap-hooks.md)
 
 ## Software & open source
 
