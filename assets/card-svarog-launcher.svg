@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="196" viewBox="0 0 592 196" role="img" aria-labelledby="sv-t sv-d">
+  <title id="sv-t">Svarog Launcher — Multi-Launchpad Trading Terminal</title>
+  <desc id="sv-d">Animated Solana and multi-chain token launching, bundling, and trading terminal card for Svarog Launcher.</desc>
+  <defs>
+    <linearGradient id="sv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141922"/>
+      <stop offset="100%" stop-color="#0b0e13"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="591" height="195" rx="14" fill="url(#sv-bg)" stroke="#29313d"/>
+  <rect x="18" y="0.5" width="110" height="2.5" fill="#f59e0b">
+    <animate attributeName="x" values="18;464;18" dur="5.5s" begin="0.7s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="20" y="28" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#f59e0b">SOLANA TOOLING · LEAD DEV</text>
+  <rect x="466" y="13" width="106" height="22" rx="11" fill="#1f1810" stroke="#7c5314"/>
+  <text x="519" y="27.5" class="mono" font-size="10" font-weight="700" text-anchor="middle" fill="#fbbf24">13 LAUNCHPADS</text>
+
+  <rect x="20" y="42" width="552" height="58" rx="9" fill="#090b0e" stroke="#1e2530"/>
+  <circle cx="58" cy="71" r="15" fill="#21180f" stroke="#f59e0b" stroke-width="1.6"/>
+  <circle cx="58" cy="71" r="5" fill="#f59e0b">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <path d="M73 71 C124 71 132 54 186 54 H336" fill="none" stroke="#2a323e" stroke-width="1.5"/>
+  <path d="M73 71 H336" fill="none" stroke="#2a323e" stroke-width="1.6"/>
+  <path d="M73 71 C124 71 132 88 186 88 H336" fill="none" stroke="#2a323e" stroke-width="1.5"/>
+
+  <circle r="3.2" fill="#fbbf24"><animateMotion dur="1.7s" repeatCount="indefinite" path="M73 71 C124 71 132 54 186 54 H336"/></circle>
+  <circle r="3.6" fill="#ff746c"><animateMotion dur="1.3s" begin="0.3s" repeatCount="indefinite" path="M73 71 H336"/></circle>
+  <circle r="3.2" fill="#5ad488"><animateMotion dur="1.8s" begin="0.6s" repeatCount="indefinite" path="M73 71 C124 71 132 88 186 88 H336"/></circle>
+
+  <rect x="336" y="47" width="222" height="13" rx="3" fill="#121720" stroke="#28313e"/>
+  <text x="348" y="56.5" class="mono" font-size="8.2" fill="#8b95a2">PUMP.FUN · RAYDIUM · 9 CHAINS</text>
+  <rect x="336" y="64" width="222" height="14" rx="3" fill="#21180f" stroke="#f59e0b"/>
+  <text x="348" y="74" class="mono" font-size="8.5" font-weight="700" fill="#fbbf24">BUNDLE ROUTER · 0-SLOT EXEC</text>
+  <rect x="336" y="82" width="222" height="13" rx="3" fill="#121720" stroke="#28313e"/>
+  <text x="348" y="91.5" class="mono" font-size="8.2" fill="#5ad488">PRACTICE MODE · PRETEND SOL</text>
+
+  <text x="20" y="128" class="sans" font-size="18.5" font-weight="700" fill="#f3f6f9">Svarog Launcher</text>
+  <text x="20" y="149" class="sans" font-size="12.5" fill="#929da8">Multi-launchpad token launching, bundling, and trading terminal across Solana</text>
+  <text x="20" y="166" class="sans" font-size="12.5" fill="#929da8">and EVM chains, with wallet routing and risk-free practice trading mode.</text>
+
+  <text x="20" y="185" class="mono" font-size="10" fill="#6f7a88">svaroglauncher.com</text>
+  <text x="572" y="185" class="mono" font-size="10.5" font-weight="700" text-anchor="end" fill="#fbbf24">LAUNCH TERMINAL ↗</text>
+</svg>

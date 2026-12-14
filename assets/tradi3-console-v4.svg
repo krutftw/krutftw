@@ -107,25 +107,25 @@
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.30;0.31;1" dur="16s" repeatCount="indefinite"/>
       <text x="34" y="218" class="s12 bold" fill="#f3f6f9">agent-hub</text>
       <text x="194" y="218" class="s12 mut">local multi-agent rooms · Tauri v2 · 45 MCP</text>
-      <text x="704" y="218" class="s11 red" text-anchor="end">[ v4.0.0 ]</text>
+      <text x="704" y="218" class="s11 red" text-anchor="end">[ OSS ]</text>
     </g>
     <g>
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.33;0.34;1" dur="16s" repeatCount="indefinite"/>
-      <text x="34" y="241" class="s12 bold" fill="#f3f6f9">bounty-operator</text>
-      <text x="194" y="241" class="s12 mut">evidence-checked report review · SHA-256</text>
+      <text x="34" y="241" class="s12 bold" fill="#f3f6f9">polytraderbot</text>
+      <text x="194" y="241" class="s12 mut">non-custodial Polymarket terminal · 6 bots</text>
       <text x="704" y="241" class="s11 grn" text-anchor="end">[ LIVE ]</text>
     </g>
     <g>
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.36;0.37;1" dur="16s" repeatCount="indefinite"/>
-      <text x="34" y="264" class="s12 bold" fill="#f3f6f9">polytraderbot</text>
-      <text x="194" y="264" class="s12 mut">non-custodial Polymarket terminal · 6 bots</text>
-      <text x="704" y="264" class="s11 grn" text-anchor="end">[ LIVE ]</text>
+      <text x="34" y="264" class="s12 bold" fill="#f3f6f9">svarog-launcher</text>
+      <text x="194" y="264" class="s12 mut">multi-launchpad Solana &amp; EVM terminal</text>
+      <text x="704" y="264" class="s11 amb" text-anchor="end">[ LIVE ]</text>
     </g>
     <g>
       <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.39;0.40;1" dur="16s" repeatCount="indefinite"/>
-      <text x="34" y="287" class="s12 bold" fill="#f3f6f9">askjohnno</text>
-      <text x="194" y="287" class="s12 mut">sports forecasts · public settled ledger</text>
-      <text x="704" y="287" class="s11 ice" text-anchor="end">[ PUBLIC ]</text>
+      <text x="34" y="287" class="s12 bold" fill="#f3f6f9">ram-raccoon</text>
+      <text x="194" y="287" class="s12 mut">local memory &amp; commit diagnostics · MIT</text>
+      <text x="704" y="287" class="s11 ice" text-anchor="end">[ OSS ]</text>
     </g>
 
     <!-- cmd 3: audit ledger public -->

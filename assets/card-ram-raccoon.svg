@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="196" viewBox="0 0 592 196" role="img" aria-labelledby="rr-t rr-d">
+  <title id="rr-t">RAM Raccoon — Local Memory Diagnostics</title>
+  <desc id="rr-d">Animated memory pressure and Windows commit headroom diagnostics card for RAM Raccoon.</desc>
+  <defs>
+    <linearGradient id="rr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141922"/>
+      <stop offset="100%" stop-color="#0b0e13"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="591" height="195" rx="14" fill="url(#rr-bg)" stroke="#29313d"/>
+  <rect x="18" y="0.5" width="110" height="2.5" fill="#85b5e8">
+    <animate attributeName="x" values="18;464;18" dur="5.8s" begin="1.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="20" y="28" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#85b5e8">LOCAL DIAGNOSTICS · OPEN SOURCE</text>
+  <rect x="478" y="13" width="94" height="22" rx="11" fill="#141c27" stroke="#2c4460"/>
+  <text x="525" y="27.5" class="mono" font-size="10" font-weight="700" text-anchor="middle" fill="#85b5e8">MIT · CLI/MCP</text>
+
+  <rect x="20" y="42" width="552" height="58" rx="9" fill="#090b0e" stroke="#1e2530"/>
+  <text x="36" y="59" class="mono" font-size="9" fill="#8b95a2">RAM &amp; WINDOWS COMMIT HEADROOM</text>
+  <rect x="36" y="66" width="320" height="11" rx="3" fill="#151b24" stroke="#28313e"/>
+  <rect x="38" y="68" width="194" height="7" rx="2" fill="#3a4556"/>
+  <rect x="232" y="68" width="84" height="7" rx="2" fill="#ff746c">
+    <animate attributeName="width" values="92;26;92" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="36" y="92" class="mono" font-size="8.5" fill="#6f7a88">READ-ONLY DEFAULT · MEASURED BEFORE/AFTER PROOF</text>
+
+  <rect x="382" y="51" width="176" height="40" rx="6" fill="#121a16" stroke="#2d573f">
+    <animate attributeName="stroke" values="#2d573f;#5ad488;#2d573f" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="398" cy="65" r="3" fill="#5ad488">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="409" y="68.5" class="mono" font-size="9.5" font-weight="700" fill="#5ad488">APPROVAL-GATED</text>
+  <text x="398" y="82.5" class="mono" font-size="8.2" fill="#8b95a2">SAFE CODEX RECOVERY</text>
+
+  <text x="20" y="128" class="sans" font-size="18.5" font-weight="700" fill="#f3f6f9">RAM Raccoon</text>
+  <text x="20" y="149" class="sans" font-size="12.5" fill="#929da8">Local memory pressure &amp; Windows commit headroom diagnostics for humans and</text>
+  <text x="20" y="166" class="sans" font-size="12.5" fill="#929da8">coding agents — read-only by default with explicitly approved recovery.</text>
+
+  <text x="20" y="185" class="mono" font-size="10" fill="#6f7a88">github.com/krutftw/ramraccoon</text>
+  <text x="572" y="185" class="mono" font-size="10.5" font-weight="700" text-anchor="end" fill="#85b5e8">OPEN REPO ↗</text>
+</svg>

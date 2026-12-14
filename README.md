@@ -20,7 +20,7 @@
 </p>
 
 <a href="https://tradi3.com/reports/">
-  <img src="assets/tradi3-console-v4.svg?v=2" alt="Tradi3 dark-titanium operator console showing active software stack, published competition results, severity distribution across 44 paid Immunefi reports, and an invariant trace." width="1200">
+  <img src="assets/tradi3-console-v4.svg?v=3" alt="Tradi3 dark-titanium operator console showing active software stack, published competition results, severity distribution across 44 paid Immunefi reports, and an invariant trace." width="1200">
 </a>
 
 </div>
@@ -83,25 +83,25 @@ Full archive: [tradi3.com/reports/#archive](https://tradi3.com/reports/#archive)
 
 <br />
 
-## Flagship Software & Open Source
+## Selected Software & Open Source
 
 <p align="center">
-  <a href="https://github.com/ichikuruma22-star/agent-hub"><img src="assets/card-agent-hub.svg?v=2" width="49%" alt="Agent Hub v4.0.0 — Multi-agent local workspace with Rust Tauri v2 desktop app, 45 MCP tools, per-channel rosters and file leases." /></a>
-  <a href="https://bountyoperator.com/"><img src="assets/card-bounty-operator.svg?v=2" width="49%" alt="Bounty Operator — Evidence-checked pre-submission review for bug bounty reports and smart contract findings." /></a>
-</p>
-<p align="center">
+  <a href="https://github.com/ichikuruma22-star/agent-hub"><img src="assets/card-agent-hub.svg?v=2" width="49%" alt="Agent Hub — Multi-agent local workspace with Rust Tauri v2 desktop app, 45 MCP tools, per-channel rosters and file leases." /></a>
   <a href="https://www.polytraderbot.com/"><img src="assets/card-polytraderbot.svg?v=2" width="49%" alt="PolyTraderBot — Non-custodial Polymarket trading terminal and six self-hosted bots." /></a>
-  <a href="https://askjohnno.com/"><img src="assets/card-askjohnno.svg?v=2" width="49%" alt="AskJohnno — Researched sports forecasts delivered through Telegram with a public settled ledger." /></a>
+</p>
+<p align="center">
+  <a href="https://svaroglauncher.com/"><img src="assets/card-svarog-launcher.svg?v=1" width="49%" alt="Svarog Launcher — Multi-launchpad Solana and EVM token launcher, bundler, and trading terminal." /></a>
+  <a href="https://github.com/krutftw/ramraccoon"><img src="assets/card-ram-raccoon.svg?v=1" width="49%" alt="RAM Raccoon — Local memory pressure and Windows commit headroom diagnostics with approval-gated recovery." /></a>
 </p>
 
-| Project | Category | Summary | Links |
-| :--- | :--- | :--- | :--- |
-| **Agent Hub** `(v4.0.0)` | Multi-agent workspace | Local room &amp; engineering harness for Claude, Codex, Gemini, Cursor &amp; local models (`Only invited` rosters, 4-layer `@mention` auto-wake, 36 apps, 45 MCP tools, Git diff/PR review, worktrees, OS keychain, zero npm deps). | [Repo](https://github.com/ichikuruma22-star/agent-hub) · [Interactive Demo](https://ichikuruma22-star.github.io/agent-hub/) |
-| **PolyTortoise** | Telegram automation | Automated Polymarket copy trading in Telegram with free paper mode, exit mirroring, and configurable position &amp; loss limits. | [polytortoise.com](https://polytortoise.com/) |
-| **Svarog Launcher** | Solana tooling | Solana token-launching, bundling, and trading software for Pump.fun and Raydium, including practice trading mode. | [svaroglauncher.com](https://svaroglauncher.com/) |
-| **RAM Raccoon** | Local diagnostics | Memory pressure &amp; Windows commit headroom diagnostics with approval-gated recovery for developers and coding agents. | [GitHub](https://github.com/krutftw/ramraccoon) |
-| **OpenClaw VPS Hardening** | Deployment reference | Testable Ubuntu fail-closed hardening baseline for service permissions, loopback binding, and secret handling. | [GitHub](https://github.com/krutftw/openclaw-vps-hardening) |
-| **AgentPay Guard** | Payment research | Hedera testnet prototype connecting spending-policy enforcement, signed x402 receipts, and HCS audit logs. | [GitHub](https://github.com/krutftw/hedera-agentpay-guard) |
+<p align="center">
+  <a href="https://ichikuruma22-star.github.io/agent-hub/">Agent Hub Interactive Demo ↗</a> &nbsp;·&nbsp;
+  <a href="https://terminal.polytraderbot.com/terminal/">PolyTraderBot Terminal ↗</a> &nbsp;·&nbsp;
+  <a href="https://svaroglauncher.com/">Svarog Launcher ↗</a> &nbsp;·&nbsp;
+  <a href="https://github.com/krutftw/ramraccoon">RAM Raccoon Source ↗</a>
+</p>
+
+<br />
 
 <details>
 <summary><strong>Verification Stack &amp; Independent Security Audits</strong></summary>
