@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="img" aria-labelledby="ft-t ft-d">
+  <title id="ft-t">Tradi3 · Independent Security Audits &amp; Contact</title>
+  <desc id="ft-d">Independent smart contract audits and software engineering by Kurt Landman (Tradi3) in Perth, Australia. Contact hello@tradi3.com.</desc>
+  <defs>
+    <clipPath id="ft-clip"><rect x="0.5" y="0.5" width="1199" height="59" rx="12"/></clipPath>
+    <linearGradient id="ft-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ed4037" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff746c" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ed4037" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    .scan { animation: scan 9s linear infinite; }
+    @keyframes scan { 0% { transform: translateX(-240px); } 100% { transform: translateX(1260px); } }
+    @media (prefers-reduced-motion: reduce) { .scan { animation: none; } }
+  </style>
+  <g clip-path="url(#ft-clip)">
+    <rect width="1200" height="60" fill="#090b0e"/>
+    <rect x="0" y="0" width="220" height="1.5" fill="url(#ft-beam)" class="scan"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="59" rx="12" fill="none" stroke="#242b36"/>
+  <text x="24" y="34.5" class="mono" font-size="11.5" font-weight="700" fill="#f3f6f9" letter-spacing="1.4">TRADI3<tspan fill="#ff746c">_</tspan></text>
+  <text x="116" y="34.5" class="mono" font-size="11" fill="#8b95a2">INDEPENDENT SMART CONTRACT AUDITS &amp; SYSTEMS ENGINEERING · PERTH, WESTERN AUSTRALIA</text>
+  <text x="1176" y="34.5" class="mono" font-size="11.5" font-weight="700" text-anchor="end" fill="#ff746c">HELLO@TRADI3.COM ↗</text>
+</svg>
